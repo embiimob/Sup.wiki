@@ -137,12 +137,12 @@
 
 <b>table name:</b> LOG <br>
 <b>key:</b> signature_address!collection_id!object_id!sequential_number! <br>
-<b>value:</b> {"GIV": "signature_address!collection_id!object_id","frm": "<old_address> / null","to": "<new_address>","qty": "13","tid": "2367c4b405d7a016e52fa6c49d8327ec668735864e42fa624fae47127f3a676b","stamp": "1671571966233","error": null}<br>
+<b>value:</b> {"GIV": 13,"frm": "<old_address> / null","to": "<new_address>","tid": "2367c4b405d7a016e52fa6c49d8327ec668735864e42fa624fae47127f3a676b","stamp": "1671571966233","error": null}<br>
 <b>usage:</b> log give transaction with error message
 <p>
 <b>table name:</b> LOG <br>
 <b>key:</b> signature_address!sequential_number! <br>
-<b>value:</b> {"PRO": "<b>create</b>","@nm": "mork","tid": "0c1b3377e5663fcbf0f6af521b7f23b4819b5160168221923c46767a23d3bfe6","stamp": "1671571966230","error": null}<br>
+<b>value:</b> {"PRO": "<b>create</b>","@nm": "mark","tid": "0c1b3377e5663fcbf0f6af521b7f23b4819b5160168221923c46767a23d3bfe6","stamp": "1671571966230","error": null}<br>
 <b>usage:</b> log profile creation transaction with error message
 <p>  
 <b>table name:</b> LOG <br>
@@ -162,20 +162,20 @@
 <p>
 <b>table name:</b> LOG <br>
 <b>key:</b> signature_address!collection_id!object_id!sequential_number! <br>
-<b>value:</b> {"OBJ": "signature_address!collection_id!object_id!","qty": "1000","img":"41e38cda3af5aa977bc9aff7908c853279f65a5f49dd6e118a9753e9b1b35cd9/Flowers of war no were but down.jpg","nme":"Flowers of war no were but down","cre":["mzbQbFQeCx14eqAaGfFeZDbsCDonfxWncK","mi6sny27VH8RZ8Fns4mbbEF7JogSXoobkd"],"tid": "f34f074929e664608791d162b02fa87a59571aafc0754be8b6760e27d7613dbf","stamp": "1671571966239","error": null}<br>
+<b>value:</b> {"OBJ": 1000,"img":"41e38cda3af5aa977bc9aff7908c853279f65a5f49dd6e118a9753e9b1b35cd9/Flowers of war no were but down.jpg","nme":"Flowers of war no were but down","cre":["mzbQbFQeCx14eqAaGfFeZDbsCDonfxWncK","mi6sny27VH8RZ8Fns4mbbEF7JogSXoobkd"],"tid": "f34f074929e664608791d162b02fa87a59571aafc0754be8b6760e27d7613dbf","stamp": "1671571966239","error": null}<br>
 <b>usage:</b> log creation of object with error message
 <p>
 <b>table name:</b> LOG <br>  
 <b>key:</b> signature_address!collection_id!object_id!sequential_number! <br>
-<b>value:</b> {"BRN": "signature_address!collection_id!object_id!","owner": "owner_address","qty": "13","img":"41e38cda3af5aa977bc9aff7908c853279f65a5f49dd6e118a9753e9b1b35cd9/Flowers of war no were but down.jpg","nme":"Flowers of war no were but down","tid": "25fe3d1c676b5efce25bb5bce66daad9f7f8ca529db4513b0a1c48596579ac46","stamp": "1671571966240","error": null}<br>
+<b>value:</b> {"BRN": 13 ,"owner": "owner_address","img":"41e38cda3af5aa977bc9aff7908c853279f65a5f49dd6e118a9753e9b1b35cd9/Flowers of war no were but down.jpg","nme":"Flowers of war no were but down","tid": "25fe3d1c676b5efce25bb5bce66daad9f7f8ca529db4513b0a1c48596579ac46","stamp": "1671571966240","error": null}<br>
 <b>usage:</b> log burning of owned objects with error message
 <p>
 <b>table name:</b> LOG <br>
 <b>key:</b> signature_address!collection_id!sequential_number! <br>
-<b>value:</b> {"BRN": "signature_address!collection_id!","@nm": "morks_gallery","img":"3ff52882c93420c8fe4a90f6fa94b2a563316b5e7b83afe2ddd5bcadc86d3821@BTC/FakeUFO.png","tid": "25fe3d1c676b5efce25bb5bce66daad9f7f8ca529db4513b0a1c48596579ac46","stamp": "1671571966241","error": null}<br>
+<b>value:</b> {"BRN": "COL","@nm": "morks_gallery","img":"3ff52882c93420c8fe4a90f6fa94b2a563316b5e7b83afe2ddd5bcadc86d3821@BTC/FakeUFO.png","tid": "25fe3d1c676b5efce25bb5bce66daad9f7f8ca529db4513b0a1c48596579ac46","stamp": "1671571966241","error": null}<br>
 <b>usage:</b> log burning of a collection with error message
 <p>  
 <b>table name:</b> LOG <br>
 <b>key:</b> signature_address!sequential_number! <br>
-<b>value:</b> {"BRN": "<signature_address>","@nm":"mork","img":"a87d87b2b9821c4fc7d2c349cdda7542627b774d56db81e3a988503735b8a4f9/mork.jpg","tid": "25fe3d1c676b5efce25bb5bce66daad9f7f8ca529db4513b0a1c48596579ac46","stamp": "1671571966242","error": null}<br>
+<b>value:</b> {"BRN": "PRO","@nm":"mork","img":"a87d87b2b9821c4fc7d2c349cdda7542627b774d56db81e3a988503735b8a4f9/mork.jpg","tid": "25fe3d1c676b5efce25bb5bce66daad9f7f8ca529db4513b0a1c48596579ac46","stamp": "1671571966242","error": null}<br>
 <b>usage:</b> log burning of a profile with error message
