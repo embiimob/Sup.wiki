@@ -117,15 +117,15 @@
 
 <p>
 <b>table name:</b> OBJ <br>
-<b>key:</b> owner_address!signature_address:collection_id:object_id <br>
+<b>key:</b> owner_address!signature_address!collection_id!object_id! <br>
 <b>value:</b> 10000000
-<b>usage:</b> return object(s) currently owned by an address with qty owned
+<b>usage:</b>  get / set qty object(s) currently owned by an address
 <p>
 
 <b>table name:</b> OBJ <br>
-<b>key:</b> signature_address:collection_id:object_id!owner_address <br>
+<b>key:</b> signature_address!collection_id!object_id!owner_address <br>
 <b>value:</b> 10000000
-<b>usage:</b> return owner(s) of an object with qty owned
+<b>usage:</b> get / set owner(s) of an object with qty owned
 <p>
 <p>
 
